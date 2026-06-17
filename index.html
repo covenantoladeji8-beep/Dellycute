@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decutesparkle Accessories | Responsive Catalog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sacramento&display=swap');
+        .brand-font { font-family: 'Sacramento', cursive; }
+        .body-font { font-family: 'Poppins', sans-serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="body-font bg-pink-50/50 text-gray-800 antialiased overflow-x-hidden">
+
+    <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-40 transition-all w-full">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center max-w-7xl">
+            <div class="flex flex-col">
+                <span class="brand-font text-2xl sm:text-3xl font-bold text-pink-600 leading-none">Decutesparkle</span>
+                <span class="text-[9px] sm:text-[10px] uppercase tracking-widest text-gray-500 font-semibold">Accessories & Luxury</span>
+            </div>
+            
+            <nav class="hidden md:flex space-x-6 font-medium text-gray-600">
+                <a href="#home" class="hover:text-pink-600 transition">Home</a>
+                <a href="#accessories" class="hover:text-pink-600 transition">Accessories</a>
+                <a href="#bags" class="hover:text-pink-600 transition">Bags</a>
+                <a href="#shoes" class="hover:text-pink-600 transition">Shoes</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-4">
+                <button onclick="toggleCart()" class="relative p-2 text-gray-700 hover:text-pink-600 transition focus:outline-none">
+                    <i class="fas fa-shopping-bag text-xl sm:text-2xl"></i>
+                    <span id="cart-count" class="absolute top-0 right-0 bg-pink-600 text-white text-[10px] font-bold rounded-full w-4 h-4 sm:w-5 sm:h-5 flex items-center justify-center hidden">0</span>
+                </button>
+                <a href="https://wa.me/2347039060740" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-full font-medium shadow flex items-center gap-1.5 text-xs sm:text-sm transition whitespace-nowrap">
+                    <i class="fab fa-whatsapp text-base sm:text-lg"></i> Direct Chat
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="relative bg-gradient-to-r from-pink-100 via-purple-50 to-pink-100 py-12 sm:py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center max-w-3xl">
+            <span class="bg-white text-pink-600 border border-pink-200 px-3 py-1 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider shadow-sm inline-block">
+                Shop Unique Accessories 💯👌❤️
+            </span>
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold text-gray-900 mt-4 mb-4 sm:mb-6 leading-tight">Your One-Stop Luxury Boutique</h1>
+            <p class="text-sm sm:text-base md:text-lg text-gray-600 mb-6 sm:mb-8 leading-relaxed max-w-2xl mx-auto">Discover a highly-curated collection of aesthetic gift boxes, designer hand bags, premium sneakers, elegant heels, and custom sets tailored for you.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-4">
+                <a href="#accessories" class="w-full sm:w-auto bg-pink-600 hover:bg-pink-700 text-white font-semibold px-8 py-3 rounded-xl shadow-md transition text-center text-sm sm:text-base">Shop Collection</a>
+                <div class="w-full sm:w-auto flex items-center justify-center gap-2 text-xs sm:text-sm text-gray-600 bg-white px-4 py-3 rounded-xl shadow-sm border border-pink-100">
+                    <span class="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></span> Open 24 Hours | Lagos, Ojo
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white border-y border-pink-100 py-4">
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs sm:text-sm font-medium text-gray-600 max-w-7xl">
+            <div class="flex items-center justify-center gap-2"><i class="fas fa-truck text-pink-500"></i> Nationwide Delivery</div>
+            <div class="flex items-center justify-center gap-2"><i class="fas fa-gift text-pink-500"></i> Custom Packaging</div>
+            <div class="flex items-center justify-center gap-2"><i class="fas fa-check-circle text-pink-500"></i> Quality Guaranteed</div>
+            <div class="flex items-center justify-center gap-2"><i class="fas fa-heart text-pink-500"></i> Friendly Support</div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-4 py-8 sm:py-12 space-y-12 sm:space-y-20 max-w-7xl">
+
+        <section id="accessories" class="scroll-mt-20">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-6 sm:mb-8 border-b border-pink-100 pb-4 gap-2">
+                <div>
+                    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">Unique Accessories & Gifts</h2>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Stunning surprise packages and customized essential items</p>
+                </div>
+                <span class="self-start sm:self-auto text-[10px] font-semibold text-pink-600 bg-pink-100 px-2.5 py-1 rounded-full uppercase tracking-wider">Items: 4</span>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="blob:https://web.whatsapp.com/60d0c8f9-bc51-4906-8878-876ae3ed5c7d" alt="Gift for her" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 text-white text-[9px] font-bold px-2 py-0.5 rounded-md uppercase">Hot Seller</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base line-clamp-1">Luxury Gift Box For Her</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦46,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Luxury Gift Box For Her', 46000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1622737133809-d95047b9e673?q=80&w=600&auto=format&fit=crop" alt="Cooling Fan" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base line-clamp-1">Portable Cosmetic Cooling Fan</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦11,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Cosmetic Cooling Fan', 11000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=600&auto=format&fit=crop" alt="Face Roller" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base line-clamp-1">Natural Face Roller & Stone Set</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦5,500.00</p>
+                        </div>
+                        <button onclick="addToCart('Face Roller & Stone Set', 5500)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?q=80&w=600&auto=format&fit=crop" alt="Mini Gift Box" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base line-clamp-1">Mini Aesthetic Gift Box For Her</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦13,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Mini Gift Box For Her', 13000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bags" class="scroll-mt-20">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-6 sm:mb-8 border-b border-pink-100 pb-4 gap-2">
+                <div>
+                    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">Designer Handbags & Totes</h2>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">High-quality textures and trends to complete your outfit</p>
+                </div>
+                <span class="self-start sm:self-auto text-[10px] font-semibold text-pink-600 bg-pink-100 px-2.5 py-1 rounded-full uppercase tracking-wider">Items: 3</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop" alt="Handbag" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Premium Leather Handbag</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦6,500.00</p>
+                        </div>
+                        <button onclick="addToCart('Premium Leather Handbag', 6500)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc15a7a0?q=80&w=600&auto=format&fit=crop" alt="Luxury Tote" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 bg-purple-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-md uppercase">Trending</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Classic Elegance Tote Bag</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦18,500.00</p>
+                        </div>
+                        <button onclick="addToCart('Classic Elegance Tote Bag', 18500)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=600&auto=format&fit=crop" alt="Mini Shoulder Bag" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Mini Quilted Shoulder Bag</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦12,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Mini Quilted Shoulder Bag', 12000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shoes" class="scroll-mt-20">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-6 sm:mb-8 border-b border-pink-100 pb-4 gap-2">
+                <div>
+                    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">Footwear Collection</h2>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Step out in confidence with cozy sneakers and beautiful heels</p>
+                </div>
+                <span class="self-start sm:self-auto text-[10px] font-semibold text-pink-600 bg-pink-100 px-2.5 py-1 rounded-full uppercase tracking-wider">Items: 3</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=600&auto=format&fit=crop" alt="Sneakers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Streetwear Pastel Sneakers</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦24,500.00</p>
+                        </div>
+                        <button onclick="addToCart('Streetwear Pastel Sneakers', 24500)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600&auto=format&fit=crop" alt="Stiletto Heels" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 bg-pink-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-md uppercase">Premium Choice</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Stiletto Pointed-Toe Heels</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦32,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Stiletto Pointed-Toe Heels', 32000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative aspect-square overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?q=80&w=600&auto=format&fit=crop" alt="Block Heels" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm sm:text-base">Strappy Comfort Block Heels</h3>
+                            <p class="text-pink-600 font-bold text-base sm:text-lg mt-1">₦19,000.00</p>
+                        </div>
+                        <button onclick="addToCart('Strappy Comfort Block Heels', 19000)" class="w-full mt-3 bg-gray-900 hover:bg-pink-600 text-white text-center py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart text-[10px]"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 w-full sm:max-w-md bg-white shadow-2xl flex flex-col justify-between z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="p-4 sm:p-6 overflow-y-auto flex-1">
+            <div class="flex items-start justify-between border-b pb-4 mb-4">
+                <h2 class="text-lg sm:text-xl font-bold text-gray-900 flex items-center gap-2"><i class="fas fa-shopping-basket text-pink-600"></i> Selected Order Items</h2>
+                <button onclick="toggleCart()" class="text-gray-400 hover:text-gray-500 p-2 focus:outline-none"><i class="fas fa-times text-xl"></i></button>
+            </div>
+            <div id="cart-items" class="space-y-4 divide-y divide-gray-100">
+                <p class="text-center text-gray-400 py-8 text-sm">Your cart is empty. Add items to start.</p>
+            </div>
+        </div>
+        <div class="p-4 sm:p-6 bg-gray-50 border-t border-gray-100 space-y-4">
+            <div class="flex justify-between font-semibold text-sm sm:text-base text-gray-900">
+                <span>Subtotal:</span>
+                <span id="cart-total">₦0.00</span>
+            </div>
+            <button onclick="checkoutToWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white text-center py-3 rounded-xl font-semibold shadow flex items-center justify-center gap-2 transition text-sm sm:text-base">
+                <i class="fab fa-whatsapp text-xl"></i> Confirm Order via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <section id="contact" class="bg-white py-12 sm:py-16 border-t border-pink-100 w-full">
+        <div class="container mx-auto px-4 max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
+            <div>
+                <span class="brand-font text-3xl sm:text-4xl text-pink-600">Decutesparkle</span>
+                <p class="text-sm sm:text-base text-gray-600 mt-3 mb-6 leading-relaxed">We provide premium lifestyle services, designer products, and beautiful gift setups tailored to elevate your overall aura or surprise someone special.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3 sm:gap-4">
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 bg-pink-100 rounded-xl flex items-center justify-center text-pink-600 flex-shrink-0"><i class="fas fa-phone-alt text-sm"></i></div>
+                        <div>
+                            <p class="text-[9px] sm:text-[10px] text-gray-400 font-bold uppercase tracking-wider">Call / WhatsApp</p>
+                            <a href="tel:+2347039060740" class="text-sm sm:text-base text-gray-800 font-semibold hover:text-pink-600 transition">+234 703 906 0740</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 sm:gap-4">
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 bg-pink-100 rounded-xl flex items-center justify-center text-pink-600 flex-shrink-0"><i class="fas fa-envelope text-sm"></i></div>
+                        <div>
+                            <p class="text-[9px] sm:text-[10px] text-gray-400 font-bold uppercase tracking-wider">Email Address</p>
+                            <a href="mailto:veramiracle8@gmail.com" class="text-sm sm:text-base text-gray-800 font-semibold hover:text-pink-600 transition break-all">veramiracle8@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 sm:gap-4">
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 bg-pink-100 rounded-xl flex items-center justify-center text-pink-600 flex-shrink-0"><i class="fas fa-map-marker-alt text-sm"></i></div>
+                        <div>
+                            <p class="text-[9px] sm:text-[10px] text-gray-400 font-bold uppercase tracking-wider">Showroom Location</p>
+                            <p class="text-sm sm:text-base text-gray-800 font-semibold">Lagos, Ojo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-pink-50 to-purple-50 p-6 sm:p-8 rounded-2xl border border-pink-100 text-center shadow-inner">
+                <i class="fas fa-shield-check text-3xl sm:text-4xl text-emerald-500 mb-3 block"></i>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-1.5">Verified Merchant Layout</h3>
+                <p class="text-xs sm:text-sm text-gray-600 mb-5 leading-relaxed">All customer communication and order logs are routed smoothly through encrypted channels to safeguard processing data.</p>
+                <a href="https://wa.me/2347039060740" target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl shadow transition w-full justify-center text-sm">
+                    <i class="fab fa-whatsapp text-lg"></i> Launch Customer Helpdesk
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 sm:py-8 text-center text-xs sm:text-sm border-t border-gray-800 w-full px-4">
+        <p>&copy; 2026 Decutesparkle Accessories. Powered natively for premium optimization.</p>
+    </footer>
+
+    <script>
+        let cart = [];
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('translate-x-full');
+        }
+
+        function addToCart(name, price) {
+            const existingItem = cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            updateCartUI();
+            
+            // Pop open drawer smoothly on desktop or tablet for feedback
+            if (window.innerWidth > 640) {
+                const drawer = document.getElementById('cart-drawer');
+                if(drawer.classList.contains('translate-x-full')) {
+                    drawer.classList.remove('translate-x-full');
+                }
+            } else {
+                // Quick phone tactile feedback instead of blocking screen entirely
+                alert(`Added: ${name} to order collection!`);
+            }
+        }
+
+        function removeFromCart(name) {
+            cart = cart.filter(item => item.name !== name);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cartCountElement = document.getElementById('cart-count');
+            const cartTotalElement = document.getElementById('cart-total');
+            
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="text-center text-gray-400 py-8 text-sm">Your cart is empty. Add items to start an order.</p>';
+                cartCountElement.classList.add('hidden');
+                cartTotalElement.innerText = "₦0.00";
+                return;
+            }
+
+            cartCountElement.classList.remove('hidden');
+            let totalItems = 0;
+            let totalPrice = 0;
+            cartItemsContainer.innerHTML = '';
+
+            cart.forEach(item => {
+                totalItems += item.quantity;
+                totalPrice += (item.price * item.quantity);
+
+                cartItemsContainer.innerHTML += `
+                    <div class="flex justify-between items-center py-3 text-sm">
+                        <div class="pr-2">
+                            <h4 class="font-medium text-gray-800 line-clamp-1">${item.name}</h4>
+                            <p class="text-xs text-gray-500">₦${item.price.toLocaleString()} x ${item.quantity}</p>
+                        </div>
+                        <button onclick="removeFromCart('${item.name}')" class="text-red-400 hover:text-red-600 text-xs py-1 px-2 border border-red-100 rounded-md whitespace-nowrap flex-shrink-0">
+                            <i class="fas fa-trash-alt"></i> Clean
+                        </button>
+                    </div>
+                `;
+            });
+
+            cartCountElement.innerText = totalItems;
+            cartTotalElement.innerText = "₦" + totalPrice.toLocaleString();
+        }
+
+        function checkoutToWhatsApp() {
+            if (cart.length === 0) {
+                alert("Your order bag is empty!");
+                return;
+            }
+
+            let message = "Hello Decutesparkle, I want to place an order from your online store catalog:\n\n";
+            let totalPrice = 0;
+
+            cart.forEach((item, index) => {
+                let cost = item.price * item.quantity;
+                totalPrice += cost;
+                message += `${index + 1}. ${item.name} (Qty: ${item.quantity}) - ₦${cost.toLocaleString()}\n`;
+            });
+
+            message += `\n*Total Amount:* ₦${totalPrice.toLocaleString()}\n\nPlease verify availability and send payment information. Thanks!`;
+            
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/2347039060740?text=${encodedMessage}`;
+            window.open(whatsappURL, '_blank');
+        }
+    </script>
+</body>
+</html>
